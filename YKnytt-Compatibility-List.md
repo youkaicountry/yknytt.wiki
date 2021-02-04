@@ -1,5 +1,3 @@
-# YKnytt Compatibility List
-
 This is a list of worlds that have been tested in YKnytt. This list is subject to frequent change, so check back often.
 
 The worlds are arranged into 3 categories:
@@ -8,6 +6,8 @@ The worlds are arranged into 3 categories:
 - Not Playable: These worlds are fundamentally broken, do not load, or very little progress can be made in them
 
 The date in brackets next to the game name is the date of the last status update.
+
+&nbsp;
 
 ## Playable
 
