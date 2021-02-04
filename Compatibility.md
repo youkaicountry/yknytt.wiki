@@ -7,6 +7,8 @@ The worlds are arranged into 3 categories:
 - Partially Playable: These worlds are somewhat playable but not able to be completed, and/or are missing major features or objects
 - Not Playable: These worlds are fundamentally broken, do not load, or very little progress can be made in them
 
+The date in brackets next to the game name is the date of the last status update.
+
 ## Playable
 
 #### Sky Flower (Nifflas) [2021-02-04]
