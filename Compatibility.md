@@ -1,9 +1,24 @@
-## YKnytt Compatibility List
+# YKnytt Compatibility List
 
-This is a list of worlds that have been test in YKnytt
+This is a list of worlds that have been tested in YKnytt. This list is subject to frequent change, so check back often.
 
-### Playable
+The worlds are arranged into 3 categories:
+- Playable: These worlds are fully able to be completed with only minor missing features or objects
+- Partially Playable: These worlds are somewhat playable but not able to be completed, and/or are missing major features or objects
+- Not Playable: These worlds are fundamentally broken, do not load, or very little progress can be made in them
 
-### Partially Playable
+## Playable
 
-### Not Playable
+#### Sky Flower (Nifflas) [2021-02-04]
+
+Missing some minor objects.
+
+#### This Level is Unfinished (Nifflas) [2021-02-04]
+
+Missing some minor objects.
+
+#### Tutorial (Nifflas) [2021-02-04]
+
+## Partially Playable
+
+## Not Playable
