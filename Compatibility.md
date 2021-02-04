@@ -15,12 +15,22 @@ The date in brackets next to the game name is the date of the last status update
 
 Missing some minor objects.
 
+&nbsp;
+
 #### This Level is Unfinished (Nifflas) [2021-02-04]
 
 Missing some minor objects.
 
+&nbsp;
+
 #### Tutorial (Nifflas) [2021-02-04]
 
+Feature Complete.
+
+&nbsp;
+
 ## Partially Playable
+
+&nbsp;
 
 ## Not Playable
