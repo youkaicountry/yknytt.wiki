@@ -33,27 +33,27 @@ Missing some minor objects.
 
 Feature Complete.
 
-### Shipwrecked
+### Shipwrecked [2021-02-05]
 
 No special bugs found.
 
-### Frozen
+### Frozen [2021-02-05]
 
 Missing KS+ NoClimb, the rest is playable
 
-### Pixeled
+### Pixeled [2021-02-05]
 
 No special bugs found.
 
-### Juni Gets a Food
+### Juni Gets a Food [2021-02-05]
 
 No special bugs found.
 
-### Teenhmifnoeafgil
+### Teenhmifnoeafgil [2021-02-05]
 
 Check again, but last time it could be completed.
 
-### Don't eat the mushroom
+### Don't eat the mushroom [2021-02-05]
 
 No special bugs found.
 
@@ -61,61 +61,61 @@ No special bugs found.
 
 # Partially Playable
 
-### Azure serenity
+### Azure serenity [2021-02-05]
 
-**x850y935 - Polygon tile is not deleted by XWall (requires eye)**
-x990y960 - Bouncer fires invisible bullets
-Level cannot be completed due to lack of golden creatures, but almost everything is playable
+- **x850y935 - Polygon tile is not deleted by XWall (requires eye)**
+- x990y960 - Bouncer fires invisible bullets
+- Level cannot be completed due to lack of golden creatures, but almost everything is playable
 
-### A Knytt in Time
+### A Knytt in Time [2021-02-05]
 
-x1007y988 - Dark Randomizer gets stuck on curved tiles
-**x989y964 - Flying with the umbrella is short**
-After cheating, level can be completed to the good ending. Didn't play further.
+- x1007y988 - Dark Randomizer gets stuck on curved tiles
+- **x989y964 - Flying with the umbrella is short**
+- After cheating, level can be completed to the good ending. Didn't play further.
 
-### Infestation
+### Infestation [2021-02-05]
 
 Looks playable, no bugs found, but I didn't complete any ending yet.
 
-### The life ruby
+### The life ruby [2021-02-05]
 
-x997y1008 - Cannot jump over a shift. It should not be activated right after entering the area. Still don't know how to fix.
-Hard mode is too hard, but no special bugs found. Can complete to bad ending only with F1 saving cheat.
+- x997y1008 - Cannot jump over a shift. It should not be activated right after entering the area. Still don't know how to fix.
+- Hard mode is too hard, but no special bugs found. Can complete to bad ending only with F1 saving cheat.
 
-### A Climbing Alike
+### A Climbing Alike [2021-02-05]
 
-No KS+ custom characters, no Swim mode
-**x1000y1003 - Some tiles don't consider solid**
-x1008y1003 - Detector doesn't shine through a tunnel
-**x1006y990 - Complex behaviour that shift and sign cannot be activated together (read sign, then shift).**
-Cannot be completed to any ending.
+- No KS+ custom characters, no Swim mode
+- **x1000y1003 - Some tiles don't consider solid**
+- x1008y1003 - Detector doesn't shine through a tunnel
+- **x1006y990 - Complex behaviour that shift and sign cannot be activated together (read sign, then shift).**
+- Cannot be completed to any ending.
 
-### The Great Race
+### The Great Race [2021-02-05]
 
-**Requires physics tweaks to go further.** No other bugs found.
+- **Requires physics tweaks to go further.** No other bugs found.
 
-### Frozen Mountain 2
+### Frozen Mountain 2 [2021-02-05]
 
-Check again later, some bugs may be missing.
-Find polar light texture and check if it should be stretched to fullscreen or not (don't know area coordinates)
-**x1008y1009 - Juni can't squeeze through the tunnel**
-x1040y956 - Black custom objects on Android
-**x1050y957 - KS+ Swim is missing**
+- Check again later, some bugs may be missing.
+- Find polar light texture and check if it should be stretched to fullscreen or not (don't know area coordinates)
+- **x1008y1009 - Juni can't squeeze through the tunnel**
+- x1040y956 - Black custom objects on Android
+- **x1050y957 - KS+ Swim is missing**
 
-### A Strange Dream 50GC Edition
+### A Strange Dream 50GC Edition [2021-02-05]
 
-Check if fly spikes should collide with screen edges
-**Requires umbrella tweaking** and more golden creatures to complete.
+- Check if fly spikes should collide with screen edges
+- **Requires umbrella tweaking** and more golden creatures to complete.
 
-### The Oubliette
+### The Oubliette [2021-02-05]
 
 **Cannot squeeze through big spiker** (don't know area coordinates)
 
-### Autumn into summer
+### Autumn into summer [2021-02-05]
 
 Cannot go up on the first screen (polygon tiles + sticky)
 
-### Saving Thalanill
+### Saving Thalanill [2021-02-05]
 
 **KS+ Swim is required to fight a boss.** The rest is playable.
 
