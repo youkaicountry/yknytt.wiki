@@ -153,6 +153,6 @@ Can be completed to normal ending, but there is an empty screen if return to the
 
 Start in empty area, fall down forever.
 
-### Riku Island
+### Riku Island [2021-02-05]
 
 **x1008y1000 - Juni can't squeeze through tiles**
