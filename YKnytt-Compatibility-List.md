@@ -11,6 +11,18 @@ The date in brackets next to the game name is the date of the last status update
 
 # Playable
 
+### A Walk at Night (Quincent Cartographer) [2021-02-05]
+
+Missing some minor objects.
+
+### Capitalism! (googoogjoob) [2021-02-05]
+
+Missing some minor objects.
+
+### Core (Fredrik Andersson) [2021-02-05]
+
+Missing some minor objects.
+
 ### Petals of a Dying Flower (Talps) [2021-02-05]
 
 Missing some minor objects, small physics glitches on uneven ground.
@@ -116,3 +128,7 @@ Cannot go up on the first screen (polygon tiles + sticky)
 &nbsp;
 
 # Not Playable
+
+### Capitalism 2 (egomassive) [2021-02-05]
+
+Start in empty area, fall down forever.
