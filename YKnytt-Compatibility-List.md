@@ -41,7 +41,7 @@ Feature Complete.
 
 ### Shipwrecked [2021-02-05]
 
-No special bugs found.
+No special bugs found. Completed to normal ending.
 
 ### Frozen [2021-02-05]
 
@@ -60,6 +60,22 @@ No special bugs found.
 Check again, but last time it could be completed.
 
 ### Don't eat the mushroom [2021-02-05]
+
+No special bugs found.
+
+### Chamber of Trials [2021-02-05]
+
+No special bugs found. Completed to normal ending without secrets.
+
+### Station 07 [2021-02-05]
+
+No special bugs found.
+
+### Torchlight [2021-02-05]
+
+No special bugs found.
+
+### Knytt on the Moon [2021-02-05]
 
 No special bugs found.
 
@@ -125,6 +141,10 @@ Cannot go up on the first screen (polygon tiles + sticky)
 
 **KS+ Swim is required to fight a boss.** The rest is playable.
 
+### Emma fell, down a well [2021-02-05]
+
+Can be completed to normal ending, but there is an empty screen if return to the game and climb up.
+
 &nbsp;
 
 # Not Playable
@@ -132,3 +152,7 @@ Cannot go up on the first screen (polygon tiles + sticky)
 ### Capitalism 2 (egomassive) [2021-02-05]
 
 Start in empty area, fall down forever.
+
+### Riku Island
+
+**x1008y1000 - Juni can't squeeze through tiles**
