@@ -79,6 +79,10 @@ No special bugs found.
 
 No special bugs found.
 
+### Scrolly Polly [2021-02-06]
+
+No special bugs found.
+
 &nbsp;
 
 # Partially Playable
@@ -121,7 +125,6 @@ Looks playable, no bugs found, but I didn't complete any ending yet.
 - Check again later, some bugs may be missing.
 - Find polar light texture and check if it should be stretched to fullscreen or not (don't know area coordinates)
 - **x1008y1009 - Juni can't squeeze through the tunnel**
-- x1040y956 - Black custom objects on Android
 - **x1050y957 - KS+ Swim is missing**
 
 ### A Strange Dream 50GC Edition [2021-02-05]
