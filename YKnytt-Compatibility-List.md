@@ -33,9 +33,91 @@ Missing some minor objects.
 
 Feature Complete.
 
+### Shipwrecked
+
+No special bugs found.
+
+### Frozen
+
+Missing KS+ NoClimb, the rest is playable
+
+### Pixeled
+
+No special bugs found.
+
+### Juni Gets a Food
+
+No special bugs found.
+
+### Teenhmifnoeafgil
+
+Check again, but last time it could be completed.
+
+### Don't eat the mushroom
+
+No special bugs found.
+
 &nbsp;
 
 # Partially Playable
+
+### Azure serenity
+
+**x850y935 - Polygon tile is not deleted by XWall (requires eye)**
+x990y960 - Bouncer fires invisible bullets
+Level cannot be completed due to lack of golden creatures, but almost everything is playable
+
+### A Knytt in Time
+
+x1007y988 - Dark Randomizer gets stuck on curved tiles
+**x989y964 - Flying with the umbrella is short**
+After cheating, level can be completed to the good ending. Didn't play further.
+
+### Infestation
+
+Looks playable, no bugs found, but I didn't complete any ending yet.
+
+### The life ruby
+
+x997y1008 - Cannot jump over a shift. It should not be activated right after entering the area. Still don't know how to fix.
+Hard mode is too hard, but no special bugs found. Can complete to bad ending only with F1 saving cheat.
+
+### A Climbing Alike
+
+No KS+ custom characters, no Swim mode
+**x1000y1003 - Some tiles don't consider solid**
+x1008y1003 - Detector doesn't shine through a tunnel
+**x1006y990 - Complex behaviour that shift and sign cannot be activated together (read sign, then shift).**
+Cannot be completed to any ending.
+
+### The Great Race
+
+**Requires physics tweaks to go further.** No other bugs found.
+
+### Frozen Mountain 2
+
+Check again later, some bugs may be missing.
+Find polar light texture and check if it should be stretched to fullscreen or not (don't know area coordinates)
+**x1008y1009 - Juni can't squeeze through the tunnel**
+x1040y956 - Black custom objects on Android
+**x1050y957 - KS+ Swim is missing**
+
+### A Strange Dream 50GC Edition
+
+Check if fly spikes should collide with screen edges
+**Requires umbrella tweaking** and more golden creatures to complete.
+
+### The Oubliette
+
+**Cannot squeeze through big spiker** (don't know area coordinates)
+
+### Autumn into summer
+
+Cannot go up on the first screen (polygon tiles + sticky)
+
+### Saving Thalanill
+
+**KS+ Swim is required to fight a boss.** The rest is playable.
 
 &nbsp;
 
