@@ -175,3 +175,7 @@ Start in empty area, fall down forever.
 ### Travel East [2021-02-08]
 
 **x996y1000 - jump with no powers is too high**
+
+### Sohe and the Rrokked [2021-02-08]
+
+**x998y994 - Juni doesn't fall in the original game (despite the tile she stands on is transparent!)** (shift is 2 screens below)
