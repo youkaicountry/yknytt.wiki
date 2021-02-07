@@ -83,6 +83,18 @@ No special bugs found.
 
 No special bugs found.
 
+### The Extinct Bird [2021-02-08]
+
+No special bugs found.
+
+### Marine [2021-02-08]
+
+No special bugs found.
+
+### Temple of the sun [2021-02-08]
+
+No special bugs found.
+
 &nbsp;
 
 # Partially Playable
@@ -98,10 +110,6 @@ No special bugs found.
 - x1007y988 - Dark Randomizer gets stuck on curved tiles
 - **x989y964 - Flying with the umbrella is short**
 - After cheating, level can be completed to the good ending. Didn't play further.
-
-### Infestation [2021-02-05]
-
-Looks playable, no bugs found, but I didn't complete any ending yet.
 
 ### The life ruby [2021-02-05]
 
@@ -159,3 +167,11 @@ Start in empty area, fall down forever.
 ### Riku Island [2021-02-05]
 
 **x1008y1000 - Juni can't squeeze through tiles**
+
+### Realm of the Pharaoh [2021-02-08]
+
+**x1010y996 - tile is not deleted by XWall**
+
+### Travel East [2021-02-08]
+
+**x996y1000 - jump with no powers is too high**
