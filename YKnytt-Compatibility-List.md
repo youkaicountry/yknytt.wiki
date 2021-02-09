@@ -95,6 +95,27 @@ No special bugs found.
 
 No special bugs found.
 
+### Emma fell, down a well [2021-02-05]
+
+Can be completed to normal ending.
+
+### Rain [2021-02-10]
+
+No special bugs found.
+
+### Luminous City [2021-02-10]
+
+No special bugs found.
+
+### Quiescent Archipelago [2021-02-10]
+
+No special bugs found.
+
+### Diminishing Resource [2021-02-10]
+
+No special bugs found.
+
+
 &nbsp;
 
 # Partially Playable
@@ -102,7 +123,6 @@ No special bugs found.
 ### Azure serenity [2021-02-05]
 
 - **x850y935 - Polygon tile is not deleted by XWall (requires eye)**
-- x990y960 - Bouncer fires invisible bullets
 - Level cannot be completed due to lack of golden creatures, but almost everything is playable
 
 ### A Knytt in Time [2021-02-05]
@@ -120,7 +140,6 @@ No special bugs found.
 
 - No KS+ custom characters, no Swim mode
 - **x1000y1003 - Some tiles don't consider solid**
-- x1008y1003 - Detector doesn't shine through a tunnel
 - **x1006y990 - Complex behaviour that shift and sign cannot be activated together (read sign, then shift).**
 - Cannot be completed to any ending.
 
@@ -142,7 +161,7 @@ No special bugs found.
 
 ### The Oubliette [2021-02-05]
 
-**Cannot squeeze through big spiker** (don't know area coordinates)
+**x991y1003 - Cannot squeeze between big spiker and a wall**
 
 ### Autumn into summer [2021-02-05]
 
@@ -152,9 +171,21 @@ Cannot go up on the first screen (polygon tiles + sticky)
 
 **KS+ Swim is required to fight a boss.** The rest is playable.
 
-### Emma fell, down a well [2021-02-05]
+### On the Treetops [2021-02-10]
 
-Can be completed to normal ending, but there is an empty screen if return to the game and climb up.
+**x993y1000 - Requires umbrella tweaking. Cannot jump over a pond from left to right (powers = 0,1,3,6)**
+
+### The World [2021-02-10]
+
+**x1005y1016 - Requires umbrella tweaking to go right**
+
+### Training Grounds [2021-02-10] - Must play for testing!!!
+
+**x1017y1006 - Requires physics tweaking. Cannot jump over a pond (powers=0,1)**
+
+### Above and below the waterfall [2021-02-10]
+
+x1012y996 - Spring (16:1) and tile on the same place causes bugs
 
 &nbsp;
 
@@ -179,3 +210,15 @@ Start in empty area, fall down forever.
 ### Sohe and the Rrokked [2021-02-08]
 
 **x998y994 - Juni doesn't fall in the original game (despite the tile she stands on is transparent!)** (shift is 2 screens below)
+
+### Harvest / Deserter Life [2021-02-10]
+
+**Cannot load map**
+
+### altf4 [2021-02-10]
+
+**x1001y1003 - Tiles don't consider solid**
+
+### Monocromatica Grotta
+
+**Requires umbrella tweaking**
