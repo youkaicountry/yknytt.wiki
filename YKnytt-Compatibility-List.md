@@ -187,6 +187,10 @@ Cannot go up on the first screen (polygon tiles + sticky)
 
 x1012y996 - Spring (16:1) and tile on the same place causes bugs
 
+### Upwards sky [2021-02-10]
+
+**x1000y991 - Juni can get stuck on uneven surface (right island)**
+
 &nbsp;
 
 # Not Playable
