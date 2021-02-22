@@ -119,6 +119,10 @@ No special bugs found.
 
 No special bugs found.
 
+### Yggdrasil [2021-02-23]
+
+No special bugs found.
+
 &nbsp;
 
 # Partially Playable
@@ -194,6 +198,14 @@ x1012y996 - Spring (16:1) and tile on the same place causes bugs
 
 **x1000y991 - Juni can get stuck on uneven surface (right island)**
 
+### Night 2 [2021-02-23]
+
+x1023y1005 - Cannot squeeze through tiles
+
+### Kavez [2021-02-23]
+
+x998y995 - Requires umbrella tweaking (all powers)
+
 &nbsp;
 
 # Not Playable
@@ -205,6 +217,7 @@ Start in empty area, fall down forever.
 ### Riku Island [2021-02-05]
 
 **x1008y1000 - Juni can't squeeze through tiles**
+**x1011y1000 - Rain object crashes after a cutscene**
 
 ### Realm of the Pharaoh [2021-02-08]
 
@@ -226,6 +239,14 @@ Start in empty area, fall down forever.
 
 **x1001y1003 - Tiles don't consider solid**
 
-### Monocromatica Grotta
+### Monocromatica Grotta [2021-02-23]
 
 **Requires umbrella tweaking**
+
+### The Lighthouse [2021-02-23]
+
+**x1001y995 - rope tile isn't solid**
+
+### The level that plays itself
+
+Automation doesn't work correctly
