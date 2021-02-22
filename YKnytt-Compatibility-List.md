@@ -216,8 +216,8 @@ Start in empty area, fall down forever.
 
 ### Riku Island [2021-02-05]
 
-**x1008y1000 - Juni can't squeeze through tiles**
-**x1011y1000 - Rain object crashes after a cutscene**
+- **x1008y1000 - Juni can't squeeze through tiles**
+- **x1011y1000 - Rain object crashes after a cutscene**
 
 ### Realm of the Pharaoh [2021-02-08]
 
