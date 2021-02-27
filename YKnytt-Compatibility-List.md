@@ -45,7 +45,7 @@ No special bugs found. Completed to normal ending.
 
 ### Frozen [2021-02-05]
 
-Spiders don't turn into wolves (missing animation overrides), and isn't deleted (different delete behaviour)
+Spiders don't turn into wolves (missing animation overrides), and are not deleted (different delete behaviour)
 
 ### Pixeled [2021-02-05]
 
@@ -121,7 +121,7 @@ No special bugs found.
 
 ### Yggdrasil [2021-02-23]
 
-No special bugs found.
+x1005y1001 - check tile below savepoint (isn't solid)
 
 ### Afar [2021-02-27]
 
@@ -136,6 +136,10 @@ Cannot go up on the first screen (polygon tiles + sticky)
 - x1031y996 - tile isn't solid (go left)
 - x1056y1000 - rats move without animation on uneven surface (they're constantly stopping)
 - x990y998 - can't squeeze through tiles
+
+### Plotless [2021-02-28]
+
+No special bugs found.
 
 &nbsp;
 
@@ -216,6 +220,21 @@ x1023y1005 - Cannot squeeze through tiles
 
 x998y995 - Requires umbrella tweaking (all powers)
 
+### My Super Secret Basement [2021-02-28]
+
+**x995y1007 - Juni is slow on slopes, and can't run away from homing enemy**
+
+### Riku Island [2021-02-28]
+
+- **x1008y1000 - Juni can't squeeze through tiles**
+- **x1011y1000 - Rain object crashes after a cutscene**
+- Also check movement on uneven tiles
+- Level can be completed
+
+### Flood [2021-02-28]
+
+**Rain object crashes after a cutscene**
+
 &nbsp;
 
 # Not Playable
@@ -223,11 +242,6 @@ x998y995 - Requires umbrella tweaking (all powers)
 ### Capitalism 2 (egomassive) [2021-02-05]
 
 Start in empty area, fall down forever.
-
-### Riku Island [2021-02-05]
-
-- **x1008y1000 - Juni can't squeeze through tiles**
-- **x1011y1000 - Rain object crashes after a cutscene**
 
 ### Realm of the Pharaoh [2021-02-08]
 
@@ -257,6 +271,10 @@ Start in empty area, fall down forever.
 
 **x1001y995 - rope tile isn't solid**
 
-### The level that plays itself
+### This level plays itself [2021-02-28]
 
-Automation doesn't work correctly
+Automation doesn't work correctly, but level can be completed
+
+### Remembrance [2021-02-28]
+
+**Probably map can't be loaded**
