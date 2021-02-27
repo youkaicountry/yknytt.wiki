@@ -45,7 +45,7 @@ No special bugs found. Completed to normal ending.
 
 ### Frozen [2021-02-05]
 
-Missing KS+ NoClimb, the rest is playable
+Spiders don't turn into wolves (missing animation overrides), and isn't deleted (different delete behaviour)
 
 ### Pixeled [2021-02-05]
 
@@ -123,6 +123,20 @@ No special bugs found.
 
 No special bugs found.
 
+### Afar [2021-02-27]
+
+No special bugs found.
+
+### Autumn into summer [2021-02-27]
+
+Cannot go up on the first screen (polygon tiles + sticky)
+
+### Gaia [2021-02-27]
+
+- x1031y996 - tile isn't solid (go left)
+- x1056y1000 - rats move without animation on uneven surface (they're constantly stopping)
+- x990y998 - can't squeeze through tiles
+
 &nbsp;
 
 # Partially Playable
@@ -169,10 +183,6 @@ No special bugs found.
 ### The Oubliette [2021-02-05]
 
 **x991y1003 - Cannot squeeze between big spiker and a wall**
-
-### Autumn into summer [2021-02-05]
-
-Cannot go up on the first screen (polygon tiles + sticky)
 
 ### Saving Thalanill [2021-02-05]
 
