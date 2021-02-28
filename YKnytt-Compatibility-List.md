@@ -235,6 +235,10 @@ x998y995 - Requires umbrella tweaking (all powers)
 
 **Rain object crashes after a cutscene**
 
+### Wild Knytt [2021-02-28]
+
+**x1020y1012 - can't climb the ledge (too high for slope)**
+
 &nbsp;
 
 # Not Playable
