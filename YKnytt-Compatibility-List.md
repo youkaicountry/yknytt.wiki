@@ -141,6 +141,10 @@ Cannot go up on the first screen (polygon tiles + sticky)
 
 No special bugs found.
 
+### Kavez [2021-02-23]
+
+x998y995 - Check umbrella tweaking (all powers) (hard, but possible)
+
 &nbsp;
 
 # Partially Playable
@@ -215,10 +219,6 @@ x1012y996 - Spring (16:1) and tile on the same place causes bugs
 ### Night 2 [2021-02-23]
 
 x1023y1005 - Cannot squeeze through tiles
-
-### Kavez [2021-02-23]
-
-x998y995 - Requires umbrella tweaking (all powers)
 
 ### My Super Secret Basement [2021-02-28]
 
