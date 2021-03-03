@@ -220,10 +220,6 @@ x1012y996 - Spring (16:1) and tile on the same place causes bugs
 
 x1023y1005 - Cannot squeeze through tiles
 
-### My Super Secret Basement [2021-02-28]
-
-**x995y1007 - Juni is slow on slopes, and can't run away from homing enemy**
-
 ### Riku Island [2021-02-28]
 
 - **x1008y1000 - Juni can't squeeze through tiles**
