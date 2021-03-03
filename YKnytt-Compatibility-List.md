@@ -162,7 +162,7 @@ x998y995 - Check umbrella tweaking (all powers) (hard, but possible)
 
 ### The life ruby [2021-02-05]
 
-- x997y1008 - Cannot jump over a shift. It should not be activated right after entering the area. Still don't know how to fix.
+- **x997y1008 - Cannot jump over a shift. It should not be activated right after entering the area. Still don't know how to fix.**
 - Hard mode is too hard, but no special bugs found. Can complete to bad ending only with F1 saving cheat.
 
 ### A Climbing Alike [2021-02-05]
@@ -238,6 +238,22 @@ x1023y1005 - Cannot squeeze through tiles
 ### Wild Knytt [2021-02-28]
 
 **x1020y1012 - can't climb the ledge (too high for slope)**
+
+### Cursed Gallery [2021-03-03]
+
+- x1003y1021 - check later. Should not be achieved without long jump
+- x1006y1006 - spider got stuck
+- **x1005y1021 - chain of shifts to turn off powers. x1007y1005 from "Don't eat the mushroom", which do not activate both shifts, should also work**
+
+### My Super Secret Basement [2021-03-03]
+
+- x1007y1012 - can't climb here, but ability to jump despite of NoJump makes the screen passable
+- **x1008y1012 - ledge is too high for NoJump**
+
+### Dragon Myth
+
+- x983y978 - Juni can get stuck on uneven tiles
+- **x1019y1020-x1019y1021 - I wonder how Juni should activate both elemental explosion and shift A, and not to die**
 
 &nbsp;
 
