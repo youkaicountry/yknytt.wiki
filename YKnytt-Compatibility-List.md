@@ -149,6 +149,12 @@ x998y995 - Check umbrella tweaking (all powers) (hard, but possible)
 
 x1000y999 - check if effect here is missing or not
 
+### On the Treetops [2021-03-05]
+
+x993y1000 - Check umbrella tweaking. Hard to jump over a pond from left to right (powers = 0,1,3,6)
+x994y999 - Spikes on the ceiling are very hard to pass
+x1009y1004 - check why an area up there shows an empty screen, instead of default gradient for this level
+
 &nbsp;
 
 # Partially Playable
@@ -189,7 +195,6 @@ x1000y999 - check if effect here is missing or not
 
 ### A Strange Dream 50GC Edition [2021-02-05]
 
-- Check if fly spikes should collide with screen edges
 - **Requires umbrella tweaking** and more golden creatures to complete.
 
 ### The Oubliette [2021-02-05]
@@ -199,10 +204,6 @@ x1000y999 - check if effect here is missing or not
 ### Saving Thalanill [2021-02-05]
 
 **KS+ Swim is required to fight a boss.** The rest is playable.
-
-### On the Treetops [2021-02-10]
-
-**x993y1000 - Requires umbrella tweaking. Cannot jump over a pond from left to right (powers = 0,1,3,6)**
 
 ### The World [2021-02-10]
 
