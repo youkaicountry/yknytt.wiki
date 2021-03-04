@@ -145,6 +145,10 @@ No special bugs found.
 
 x998y995 - Check umbrella tweaking (all powers) (hard, but possible)
 
+### Gustav's son [2021-03-04]
+
+x1000y999 - check if effect here is missing or not
+
 &nbsp;
 
 # Partially Playable
@@ -246,7 +250,7 @@ x1023y1005 - Cannot squeeze through tiles
 - x1007y1012 - can't climb here, but ability to jump despite of NoJump makes the screen passable
 - **x1008y1012 - ledge is too high for NoJump**
 
-### Dragon Myth
+### Dragon Myth [2021-03-03]
 
 - x983y978 - Juni can get stuck on uneven tiles
 - **x1019y1020-x1019y1021 - I wonder how Juni should activate both elemental explosion and shift A, and not to die**
