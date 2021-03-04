@@ -223,7 +223,7 @@ x1012y996 - Spring (16:1) and tile on the same place causes bugs
 
 ### Night 2 [2021-02-23]
 
-x1023y1005 - Cannot squeeze through tiles
+x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
 
 ### Riku Island [2021-02-28]
 
@@ -234,11 +234,11 @@ x1023y1005 - Cannot squeeze through tiles
 
 ### Flood [2021-02-28]
 
-**Rain object crashes after a cutscene**
+**Rain object crashes after a cutscene**. The rest is playable.
 
 ### Wild Knytt [2021-02-28]
 
-**x1020y1012 - can't climb the ledge (too high for slope)**
+**x1020y1012 - can't climb the ledge (too high for slope)**. The rest is playable.
 
 ### Cursed Gallery [2021-03-03]
 
@@ -250,6 +250,7 @@ x1023y1005 - Cannot squeeze through tiles
 
 - x1007y1012 - can't climb here, but ability to jump despite of NoJump makes the screen passable
 - **x1008y1012 - ledge is too high for NoJump**
+- The rest is playable
 
 ### Dragon Myth [2021-03-03]
 
