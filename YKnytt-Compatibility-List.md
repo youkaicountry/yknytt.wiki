@@ -151,9 +151,9 @@ x1000y999 - check if effect here is missing or not
 
 ### On the Treetops [2021-03-05]
 
-x993y1000 - Check umbrella tweaking. Hard to jump over a pond from left to right (powers = 0,1,3,6)
-x994y999 - Spikes on the ceiling are very hard to pass
-x1009y1004 - check why an area up there shows an empty screen, instead of default gradient for this level
+- x993y1000 - Check umbrella tweaking. Hard to jump over a pond from left to right (powers = 0,1,3,6)
+- x994y999 - Spikes on the ceiling are very hard to pass
+- x1009y1004 - check why an area up there shows an empty screen, instead of default gradient for this level
 
 &nbsp;
 
