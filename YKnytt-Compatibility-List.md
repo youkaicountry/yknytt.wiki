@@ -161,8 +161,7 @@ x1000y999 - check if effect here is missing or not
 
 ### Azure serenity [2021-02-05]
 
-- **x850y935 - Polygon tile is not deleted by XWall (requires eye)**
-- Level cannot be completed due to lack of golden creatures, but almost everything is playable
+Level cannot be completed due to lack of golden creatures, but almost everything is playable
 
 ### A Knytt in Time [2021-02-05]
 
@@ -257,6 +256,10 @@ x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
 - x983y978 - Juni can get stuck on uneven tiles
 - **x1019y1020-x1019y1021 - I wonder how Juni should activate both elemental explosion and shift A, and not to die**
 
+### Realm of the Pharaoh [2021-03-05]
+
+x1021y1008 - requires umbrella tweaking, too hard to reach an island
+
 &nbsp;
 
 # Not Playable
@@ -264,10 +267,6 @@ x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
 ### Capitalism 2 (egomassive) [2021-02-05]
 
 Start in empty area, fall down forever.
-
-### Realm of the Pharaoh [2021-02-08]
-
-**x1010y996 - tile is not deleted by XWall**
 
 ### Travel East [2021-02-08]
 
