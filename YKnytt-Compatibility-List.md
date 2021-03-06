@@ -147,7 +147,7 @@ x998y995 - Check umbrella tweaking (all powers) (hard, but possible)
 
 ### Gustav's son [2021-03-04]
 
-x1000y999 - check if effect here is missing or not
+No special bugs found.
 
 ### On the Treetops [2021-03-05]
 
@@ -171,15 +171,13 @@ Level cannot be completed due to lack of golden creatures, but almost everything
 
 ### The life ruby [2021-02-05]
 
-- **x997y1008 - Cannot jump over a shift. It should not be activated right after entering the area. Still don't know how to fix.**
+- **x997y1008 - I don't know why Juni spawns there above a shift spot (to continue jumping in other area), but in all other cases she spawn right in the spot. Is it different for fly mode and walk mode?**
 - Hard mode is too hard, but no special bugs found. Can complete to bad ending only with F1 saving cheat.
 
 ### A Climbing Alike [2021-02-05]
 
 - No KS+ custom characters, no Swim mode
 - **x1000y1003 - Some tiles don't consider solid**
-- **x1006y990 - Complex behaviour that shift and sign cannot be activated together (read sign, then shift).**
-- Cannot be completed to any ending.
 
 ### The Great Race [2021-02-05]
 
@@ -243,7 +241,6 @@ x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
 
 - x1003y1021 - check later. Should not be achieved without long jump
 - x1006y1006 - spider got stuck
-- **x1005y1021 - chain of shifts to turn off powers. x1007y1005 from "Don't eat the mushroom", which do not activate both shifts, should also work**
 
 ### My Super Secret Basement [2021-03-03]
 
