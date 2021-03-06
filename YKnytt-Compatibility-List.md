@@ -171,7 +171,7 @@ Level cannot be completed due to lack of golden creatures, but almost everything
 
 ### The life ruby [2021-02-05]
 
-- **x997y1008 - I don't know why Juni spawns there above a shift spot (to continue jumping in other area), but in all other cases she spawns right in the spot. Is it different for fly mode and walk mode?**
+- Play again later with new changes
 - Hard mode is too hard, but no special bugs found. Can complete to bad ending only with F1 saving cheat.
 
 ### A Climbing Alike [2021-02-05]
