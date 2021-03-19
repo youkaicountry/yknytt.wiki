@@ -155,13 +155,27 @@ No special bugs found.
 - x994y999 - Spikes on the ceiling are very hard to pass
 - x1009y1004 - check why an area up there shows an empty screen, instead of default gradient for this level
 
+### Azure Serenity [2021-03-19]
+
+No special bugs found.
+
+### For Egomassive [2021-03-19]
+
+- No custom characters, no animation overrides
+- x1001y1001 - deploys umbrella only at second time (automation tweaks)
+- x1001y999 - passing this screen is relatively easy, and can go right to an empty area (automation tweaks)
+
+### Sky Flower 50GC Edition [2021-03-19]
+
+No special bugs found.
+
+### Cosmic Meltdown [2021-03-19]
+
+Completed with normal difficulty.
+
 &nbsp;
 
 # Partially Playable
-
-### Azure serenity [2021-02-05]
-
-Level cannot be completed due to lack of golden creatures, but almost everything is playable
 
 ### A Knytt in Time [2021-02-05]
 
