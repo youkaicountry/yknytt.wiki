@@ -173,6 +173,10 @@ No special bugs found.
 
 Completed with normal difficulty.
 
+### Island of Mimir [2021-03-19]
+
+No special bugs found. Small issues on eneven tiles. Maybe check these spikers later (are they so hard in the original game?)
+
 &nbsp;
 
 # Partially Playable
