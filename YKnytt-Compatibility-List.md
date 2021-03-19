@@ -251,10 +251,10 @@ x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
 
 **x1020y1012 - can't climb the ledge (too high for slope)**. The rest is playable.
 
-### Cursed Gallery [2021-03-03]
+### Cursed Gallery [2021-03-19]
 
 - x1003y1021 - check later. Should not be achieved without long jump
-- x1006y1006 - spider got stuck
+- x971y1002 - check why it's too hard to pass this area (also can go to the left empty screen) (requires automation tweaks)
 
 ### My Super Secret Basement [2021-03-03]
 
