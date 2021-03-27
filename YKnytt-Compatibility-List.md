@@ -171,11 +171,18 @@ No special bugs found.
 
 ### Cosmic Meltdown [2021-03-19]
 
-Completed with normal difficulty.
+- Completed with normal difficulty.
+- Slow Homing Square - fix animation
+- Cauldron bullets - fix starting position
+- Blue bullets - fix starting position
 
 ### Island of Mimir [2021-03-19]
 
 No special bugs found. Small issues on eneven tiles. Maybe check these spikers later (are they so hard in the original game?)
+
+### Explorarium [2021-03-28]
+
+No special bugs found.
 
 &nbsp;
 
@@ -275,6 +282,11 @@ x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
 
 x1021y1008 - requires umbrella tweaking, too hard to reach an island
 
+### The Tower of Lightning [2021-03-28]
+
+- ** x1003y988 - spike moves only vertically, making the screen hard to pass **
+- ** x1004y990 - check performance, very slow **
+
 &nbsp;
 
 # Not Playable
@@ -314,3 +326,16 @@ Automation doesn't work correctly, but level can be completed
 ### Remembrance [2021-02-28]
 
 **Probably map can't be loaded**
+
+### Deserted Rustyard [2021-03-28]
+
+- ** Transparent tiles in start areas **
+- ** Empty area when returning back at start **
+
+### the forever-rain [2021-03-28]
+
+** Crashes at start **
+
+### Super Juniland [2021-03-28]
+
+x991y987 - Spikes are incompatable with precise movements
