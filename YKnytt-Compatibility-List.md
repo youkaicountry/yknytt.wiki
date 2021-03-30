@@ -121,7 +121,7 @@ No special bugs found.
 
 ### Yggdrasil [2021-03-30]
 
-x1005y1001 - currently OK, check after changes in makeTileset (complex tile)
+x1005y1001 - currently OK, check after changes in makeTileset (complex tile under savepoint)
 
 ### Afar [2021-02-27]
 
@@ -134,7 +134,7 @@ Cannot go up on the first screen (polygon tiles + sticky)
 ### Gaia [2021-03-30]
 
 - x1056y1000 - rats move without animation on uneven surface (they're constantly stopping)
-- **x990y998 - can't squeeze through tiles - with new makeTileset it's even worse**
+- **x990y998 - can't squeeze through tiles - with new makeTileset it's even worse (side quest)**
 
 ### Plotless [2021-02-28]
 
@@ -215,7 +215,7 @@ No special bugs found.
 ### Tewniletes [2021-03-28]
 
 - No special bugs found.
-- x1001y1000 - check after changes in makeTileset (propeller dude can get stuck)
+- x1001y1000 - currently OK, check after changes in makeTileset (propeller dude can get stuck)
 
 &nbsp;
 
@@ -344,4 +344,4 @@ Automation doesn't work correctly, but level can be completed
 
 ### Super Juniland [2021-03-28]
 
-x991y987 - Spikes are incompatable with precise movements
+**x991y987 - Spikes are incompatable with precise movements**
