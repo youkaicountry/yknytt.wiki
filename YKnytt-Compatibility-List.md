@@ -119,9 +119,9 @@ No special bugs found.
 
 No special bugs found.
 
-### Yggdrasil [2021-02-23]
+### Yggdrasil [2021-03-30]
 
-x1005y1001 - check tile below savepoint (isn't solid)
+x1005y1001 - currently OK, check after changes in makeTileset (complex tile)
 
 ### Afar [2021-02-27]
 
@@ -131,11 +131,10 @@ No special bugs found.
 
 Cannot go up on the first screen (polygon tiles + sticky)
 
-### Gaia [2021-02-27]
+### Gaia [2021-03-30]
 
-- x1031y996 - tile isn't solid (go left)
 - x1056y1000 - rats move without animation on uneven surface (they're constantly stopping)
-- x990y998 - can't squeeze through tiles
+- **x990y998 - can't squeeze through tiles - with new makeTileset it's even worse**
 
 ### Plotless [2021-02-28]
 
@@ -171,10 +170,7 @@ No special bugs found.
 
 ### Cosmic Meltdown [2021-03-19]
 
-- Completed with normal difficulty.
-- Slow Homing Square - fix animation
-- Cauldron bullets - fix starting position
-- Blue bullets - fix starting position
+Completed with normal difficulty.
 
 ### Island of Mimir [2021-03-19]
 
@@ -184,25 +180,52 @@ No special bugs found. Small issues on eneven tiles. Maybe check these spikers l
 
 No special bugs found.
 
+### The life ruby [2021-03-28]
+
+- Can be completed with normal difficulty
+- Hard mode is too hard, but no special bugs found. Can complete to bad ending only with F1 saving cheat.
+
+### A Climbing Alike [2021-03-30]
+
+- x1000y1003 - currently OK, check after changes in makeTileset (complex tiles)
+- No KS+ custom characters, no Swim mode
+- All bugs were fixed, so it should be playable
+
+### Upwards sky [2021-03-30]
+
+- x1000y991 - currently OK, check after changes in makeTileset (Juni can get stuck on uneven surface (right island))
+- No special bugs found.
+
+### Flood [2021-03-30]
+
+No special bugs found.
+
+### The Tower of Lightning [2021-03-30]
+
+No special bugs found.
+
+### Maintenance [2021-03-28]
+
+No special bugs found.
+
+### Coldmist Mountain [2021-03-28]
+
+No special bugs found.
+
+### Tewniletes [2021-03-28]
+
+- No special bugs found.
+- x1001y1000 - check after changes in makeTileset (propeller dude can get stuck)
+
 &nbsp;
 
 # Partially Playable
 
 ### A Knytt in Time [2021-02-05]
 
-- x1007y988 - Dark Randomizer gets stuck on curved tiles
+- x1007y988 - currently OK, check after changes in makeTileset (Dark Randomizer gets stuck on curved tiles)
 - **x989y964 - Flying with the umbrella is short**
 - After cheating, level can be completed to the good ending. Didn't play further.
-
-### The life ruby [2021-02-05]
-
-- Play again later with new changes
-- Hard mode is too hard, but no special bugs found. Can complete to bad ending only with F1 saving cheat.
-
-### A Climbing Alike [2021-02-05]
-
-- No KS+ custom characters, no Swim mode
-- **x1000y1003 - Some tiles don't consider solid**
 
 ### The Great Race [2021-02-05]
 
@@ -239,10 +262,6 @@ No special bugs found.
 
 x1012y996 - Spring (16:1) and tile on the same place causes bugs
 
-### Upwards sky [2021-02-10]
-
-**x1000y991 - Juni can get stuck on uneven surface (right island)**
-
 ### Night 2 [2021-02-23]
 
 x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
@@ -250,13 +269,8 @@ x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
 ### Riku Island [2021-02-28]
 
 - **x1008y1000 - Juni can't squeeze through tiles**
-- **x1011y1000 - Rain object crashes after a cutscene**
 - Also check movement on uneven tiles
 - Level can be completed
-
-### Flood [2021-02-28]
-
-**Rain object crashes after a cutscene**. The rest is playable.
 
 ### Wild Knytt [2021-02-28]
 
@@ -282,10 +296,15 @@ x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
 
 x1021y1008 - requires umbrella tweaking, too hard to reach an island
 
-### The Tower of Lightning [2021-03-28]
+### Squareman's Adventures [2021-03-28]
 
-- ** x1003y988 - spike moves only vertically, making the screen hard to pass **
-- ** x1004y990 - check performance, very slow **
+- No custom characters
+- **x1009y996 - can't reach umbrella, requires physics tweaks** (powers=0,1,2,3)
+
+### Deserted Rustyard [2021-03-30]
+
+- x1001y1001 - currently OK, check after changes in makeTileset (traps are complex tiles)
+- haven't played further
 
 &nbsp;
 
@@ -299,25 +318,17 @@ Start in empty area, fall down forever.
 
 **x996y1000 - jump with no powers is too high**
 
-### Sohe and the Rrokked [2021-02-08]
-
-**x998y994 - Juni doesn't fall in the original game (despite the tile she stands on is transparent!)** (shift is 2 screens below)
-
 ### Harvest / Deserter Life [2021-02-10]
 
 **Cannot load map**
 
 ### altf4 [2021-02-10]
 
-**x1001y1003 - Tiles don't consider solid**
+x1001y1003 - Tiles don't consider solid - incompatable image file, won't fix
 
 ### Monocromatica Grotta [2021-02-23]
 
 **Requires umbrella tweaking**
-
-### The Lighthouse [2021-02-23]
-
-**x1001y995 - rope tile isn't solid**
 
 ### This level plays itself [2021-02-28]
 
@@ -327,14 +338,9 @@ Automation doesn't work correctly, but level can be completed
 
 **Probably map can't be loaded**
 
-### Deserted Rustyard [2021-03-28]
+### The Lighthouse [2021-03-30]
 
-- ** Transparent tiles in start areas **
-- ** Empty area when returning back at start **
-
-### the forever-rain [2021-03-28]
-
-** Crashes at start **
+**x1001y989 - Cannot squeeze through tiles**
 
 ### Super Juniland [2021-03-28]
 
