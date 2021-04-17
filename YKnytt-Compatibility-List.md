@@ -9,6 +9,12 @@ The date in brackets next to the game name is the date of the last status update
 
 &nbsp;
 
+### [2021-04-17]
+
+Major changes in tileset generation mean that any level played before might become broken: get new ways to get stuck, thin impassable corridors, etc. Also discovered new teleportation bugs.
+
+&nbsp;
+
 # Playable
 
 ### A Walk at Night (Quincent Cartographer) [2021-02-05]
@@ -121,7 +127,7 @@ No special bugs found.
 
 ### Yggdrasil [2021-03-30]
 
-x1005y1001 - currently OK, check after changes in makeTileset (complex tile under savepoint)
+No special bugs found.
 
 ### Afar [2021-02-27]
 
@@ -134,7 +140,6 @@ Cannot go up on the first screen (polygon tiles + sticky)
 ### Gaia [2021-03-30]
 
 - x1056y1000 - rats move without animation on uneven surface (they're constantly stopping)
-- **x990y998 - can't squeeze through tiles - with new makeTileset it's even worse (side quest)**
 
 ### Plotless [2021-02-28]
 
@@ -187,13 +192,11 @@ No special bugs found.
 
 ### A Climbing Alike [2021-03-30]
 
-- x1000y1003 - currently OK, check after changes in makeTileset (complex tiles)
 - No KS+ custom characters, no Swim mode
 - All bugs were fixed, so it should be playable
 
 ### Upwards sky [2021-03-30]
 
-- x1000y991 - currently OK, check after changes in makeTileset (Juni can get stuck on uneven surface (right island))
 - No special bugs found.
 
 ### Flood [2021-03-30]
@@ -215,7 +218,19 @@ No special bugs found.
 ### Tewniletes [2021-03-28]
 
 - No special bugs found.
-- x1001y1000 - currently OK, check after changes in makeTileset (propeller dude can get stuck)
+- **x1001y1000 - Propeller dude can get stuck**
+
+### Pointless [2021-04-10]
+
+No special bugs found.
+
+### Night 2 [2021-04-17]
+
+No special bugs found.
+
+### The Lighthouse [2021-04-17]
+
+No special bugs found.
 
 &nbsp;
 
@@ -223,7 +238,6 @@ No special bugs found.
 
 ### A Knytt in Time [2021-02-05]
 
-- x1007y988 - currently OK, check after changes in makeTileset (Dark Randomizer gets stuck on curved tiles)
 - **x989y964 - Flying with the umbrella is short**
 - After cheating, level can be completed to the good ending. Didn't play further.
 
@@ -262,16 +276,6 @@ No special bugs found.
 
 x1012y996 - Spring (16:1) and tile on the same place causes bugs
 
-### Night 2 [2021-02-23]
-
-x1023y1005 - Cannot squeeze through tiles (side quest). The rest is playable.
-
-### Riku Island [2021-02-28]
-
-- **x1008y1000 - Juni can't squeeze through tiles**
-- Also check movement on uneven tiles
-- Level can be completed
-
 ### Wild Knytt [2021-02-28]
 
 **x1020y1012 - can't climb the ledge (too high for slope)**. The rest is playable.
@@ -301,10 +305,12 @@ x1021y1008 - requires umbrella tweaking, too hard to reach an island
 - No custom characters
 - **x1009y996 - can't reach umbrella, requires physics tweaks** (powers=0,1,2,3)
 
-### Deserted Rustyard [2021-03-30]
+### Riku Island [2021-04-17]
 
-- x1001y1001 - currently OK, check after changes in makeTileset (traps are complex tiles)
-- haven't played further
+- **x1008y1000 - Juni teleports in thin corridor**
+- Also check movement on uneven tiles
+- **x1015y999 - Cannot squeeze through corridor**
+- **x1016y999 - Juni gets stuck in thin corridor**
 
 &nbsp;
 
@@ -337,10 +343,6 @@ Automation doesn't work correctly, but level can be completed
 ### Remembrance [2021-02-28]
 
 **Probably map can't be loaded**
-
-### The Lighthouse [2021-03-30]
-
-**x1001y989 - Cannot squeeze through tiles**
 
 ### Super Juniland [2021-03-28]
 
