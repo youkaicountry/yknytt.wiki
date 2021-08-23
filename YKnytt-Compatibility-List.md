@@ -232,6 +232,10 @@ No special bugs found.
 
 No special bugs found.
 
+### Sohe and the Rrokked
+
+No special bugs found. Take care of x984y995 slope while tuning tile polygons
+
 &nbsp;
 
 # Partially Playable
@@ -311,6 +315,15 @@ x1021y1008 - requires umbrella tweaking, too hard to reach an island
 - Also check movement on uneven tiles
 - **x1015y999 - Cannot squeeze through corridor**
 - **x1016y999 - Juni gets stuck in thin corridor**
+
+### The Dying Core [2021-08-23]
+
+- **x981y1006 - tile too complex at x19y1, can't pass it**
+
+### Exploring the Golden Land [2021-08-23]
+
+- **x1011y998 - can't take a golden umbrella**
+- **Area loading is too slow, can't make a double jump easily**
 
 &nbsp;
 
