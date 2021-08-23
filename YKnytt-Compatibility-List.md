@@ -232,7 +232,7 @@ No special bugs found.
 
 No special bugs found.
 
-### Sohe and the Rrokked
+### Sohe and the Rrokked [2021-08-23]
 
 No special bugs found. Take care of x984y995 slope while tuning tile polygons
 
