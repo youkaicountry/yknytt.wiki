@@ -236,9 +236,17 @@ No special bugs found.
 
 No special bugs found. Take care of x984y995 slope while tuning tile polygons
 
+### Exploring the Golden Land [2021-08-23]
+
+- no special bugs found
+
 &nbsp;
 
 # Partially Playable
+
+### The Machine [2022-07-10]
+
+- **x1010y1017 - can manage to take long jump without long jump power, and shorten the necessary path**
 
 ### A Knytt in Time [2021-02-05]
 
@@ -319,11 +327,6 @@ x1021y1008 - requires umbrella tweaking, too hard to reach an island
 ### The Dying Core [2021-08-23]
 
 - **x981y1006 - tile too complex at x19y1, can't pass it**
-
-### Exploring the Golden Land [2021-08-23]
-
-- **x1011y998 - can't take a golden umbrella**
-- **Area loading is too slow, can't make a double jump easily**
 
 &nbsp;
 
