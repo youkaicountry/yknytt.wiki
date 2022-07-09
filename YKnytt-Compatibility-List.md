@@ -236,9 +236,9 @@ No special bugs found.
 
 No special bugs found. Take care of x984y995 slope while tuning tile polygons
 
-### Exploring the Golden Land [2021-08-23]
+### Exploring the Golden Land [2022-07-10]
 
-- no special bugs found
+No special bugs found
 
 &nbsp;
 
