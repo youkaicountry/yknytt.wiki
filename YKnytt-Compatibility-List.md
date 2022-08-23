@@ -166,7 +166,7 @@ No special bugs found.
 ### For Egomassive [2022-08-23]
 
 - No custom characters, no animation overrides
-- **Can't pass 100-stars deal from the first time**
+- **x1026y1001 - Shift A on layer 4 has more priority than Shift B on layer 5. Can confuse a player if he goes to shift point, then back, then to shift point again, and a deal is not possible there. Possible solutions are to rethink priorities (to connect signals in a right order) or just fix the level.**
 - **x1001y999 - passing this screen is relatively easy, and can go right to an empty area (automation tweaks)**
 
 ### Sky Flower 50GC Edition [2021-03-19]
