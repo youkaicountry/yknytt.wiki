@@ -166,8 +166,8 @@ No special bugs found.
 ### For Egomassive [2022-08-23]
 
 - No custom characters, no animation overrides
-**- Can't pass 100-stars deal from the first time**
-**- x1001y999 - passing this screen is relatively easy, and can go right to an empty area (automation tweaks)**
+- **Can't pass 100-stars deal from the first time**
+- **x1001y999 - passing this screen is relatively easy, and can go right to an empty area (automation tweaks)**
 
 ### Sky Flower 50GC Edition [2021-03-19]
 
