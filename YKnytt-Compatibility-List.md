@@ -161,7 +161,7 @@ No special bugs found.
 
 ### Azure Serenity [2021-03-19]
 
-No special bugs found.
+- Dying and immediately entering an area leaves enemies on old spots 
 
 ### For Egomassive [2022-08-23]
 
